@@ -97,15 +97,15 @@ const achievements = [
 const education = [
   {
     degree: "Master’s / Bachelor’s Degree",
-    school: "Your University Name",
-    period: "Year – Year",
-    description: "Add your major, GPA if strong, relevant coursework, or honors."
+    school: "University of North Texas",
+    period: "2022 – 2024",
+    description: "Computer and Informatiion Sciences, GPA: 3.85."
   },
   {
-    degree: "Previous Education",
-    school: "Your Previous College / School",
-    period: "Year – Year",
-    description: "Add location, specialization, or achievements."
+    degree: "Bachelors",
+    school: "GRIET",
+    period: "2016 – 2020",
+    description: "Hyderabad, India."
   }
 ];
 
@@ -166,7 +166,7 @@ function App() {
             <div className="socials">
               <a href={profile.github}>GitHub</a>
               <a href={profile.linkedin}>LinkedIn</a>
-              <a href={`mailto:${profile.email}`}>Email</a>
+              <a href={`mailto:${profile.email}`}>krishhreddy11@gmail.com</a>
               <a href="#contact">Dallas</a>
             </div>
           </div>
